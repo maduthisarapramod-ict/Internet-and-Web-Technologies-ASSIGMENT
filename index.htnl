@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreSigiriya | Self-Guided Virtual Tour</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Explore<span>Sigiriya</span></h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">History</a></li>
+                <li><a href="gardens.html">The Gardens</a></li>
+                <li><a href="climb.html">The Climb</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Sigiriya At Your Own Pace</h1>
+            <p>A step-by-step digital tour guide through the ancient rock fortress of Sri Lanka.</p>
+            <a href="gardens.html" class="btn-main">Start Virtual Tour</a>
+        </div>
+    </section>
+
+    <section class="overview">
+        <h2>Your Journey Blueprint</h2>
+        <p class="sub-title">Follow our curated path to experience Sigiriya perfectly without missing a thing.</p>
+        
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-num">01</div>
+                <h3>The Royal Gardens</h3>
+                <p>Explore the water gardens, boulder gardens, and terraced gardens at the base of the rock.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">02</div>
+                <h3>The Mirror Wall</h3>
+                <p>Climb up to see the ancient graffiti and the world-famous Sigiriya frescoes paintings.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">03</div>
+                <h3>The Lion Paw & Summit</h3>
+                <p>Pass through the massive Lion's paws and reach the top to witness the palace ruins.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ExploreSigiriya. Faculty of Technological Studies, UWU | Individual Assignment</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

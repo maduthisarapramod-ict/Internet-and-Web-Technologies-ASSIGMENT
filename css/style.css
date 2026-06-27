@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfbf7;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1a3a2a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo h2 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo h2 span {
+    color: #e5a93c;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #f4f4f4;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #4CAF50;
+}
+
+/* --- Hero Sections --- */
+.hero {
+    height: 55vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* --- Background Images Loading --- */
+.home-hero {
+    background: linear-gradient(rgba(26, 58, 42, 0.65), rgba(26, 58, 42, 0.65)), url('../images/sigiriya-hero.jpg') no-repeat center center/cover;
+}
+
+.about-hero {
+    background: linear-gradient(rgba(26, 58, 42, 0.65), rgba(26, 58, 42, 0.65)), url('../images/sigiriya-hero.jpg') no-repeat center center/cover;
+}
+
+.gardens-hero {
+    background: linear-gradient(rgba(26, 58, 42, 0.65), rgba(26, 58, 42, 0.65)), url('../images/water-gardens.jpg') no-repeat center center/cover;
+}
+
+.climb-hero {
+    background: linear-gradient(rgba(26, 58, 42, 0.65), rgba(26, 58, 42, 0.65)), url('../images/summit.jpg') no-repeat center center/cover;
+}
+
+.contact-hero {
+    background: linear-gradient(rgba(26, 58, 42, 0.65), rgba(26, 58, 42, 0.65)), url('../images/lion-paw.jpg') no-repeat center center/cover;
+}
+
+/* --- Buttons --- */
+.btn-main {
+    display: inline-block;
+    padding: 13px 32px;
+    background-color: #e5a93c;
+    color: #1a3a2a;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(229, 169, 60, 0.3);
+}
+
+.btn-main:hover {
+    background-color: #2e6b46;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* --- Layout Systems --- */
+.overview {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.overview h2 {
+    font-size: 32px;
+    color: #1a3a2a;
+    margin-bottom: 10px;
+}
+
+.sub-title {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 50px;
+}
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.step-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    text-align: left;
+    position: relative;
+    border-top: 4px solid #1a3a2a;
+    transition: transform 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+    border-top-color: #4CAF50;
+}
+
+.step-num {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgba(26, 58, 42, 0.1);
+    position: absolute;
+    right: 20px;
+}
+
+.step-card h3 {
+    margin-bottom: 15px;
+    color: #1a3a2a;
+    font-size: 21px;
+}
+
+.step-card p {
+    color: #666;
+    font-size: 15px;
+}
+
+footer {
+    background-color: #11221a;
+    color: #aaa;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    nav ul li {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+}
